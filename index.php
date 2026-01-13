@@ -1,3 +1,4 @@
+// Added display table and form - practice commit
 <?php
 include 'db.php';
 
